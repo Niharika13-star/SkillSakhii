@@ -1,0 +1,30 @@
+.custom-navbar {
+  background: linear-gradient(90deg, #343a40, #212529);
+  padding: 0.8rem 1rem;
+}
+
+.navbar-brand {
+  color: #cdd6df !important;
+  transition: color 0.3s ease;
+}
+
+.custom-link {
+  color: #f8f9fa !important;
+  transition: all 0.3s ease;
+}
+
+.custom-link:hover {
+  color: #ffc107 !important;
+  text-decoration: underline;
+}
+
+.navbar-brand:hover {
+  color: #ffc107 !important;
+}
+
+.sticky-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #343a40; /* your navbar dark background */
+}

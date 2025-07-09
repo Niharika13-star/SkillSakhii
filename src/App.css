@@ -1,0 +1,159 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+body {
+  background: linear-gradient(to right, #ffe0e0, #fff1cc);
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.job-card {
+  background-color: #fff0f5;
+  border-radius: 15px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 1);
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+
+.gradient-btn {
+  background: linear-gradient(90deg, #ec407a, #f48fb1);
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.gradient-btn:hover {
+  background: linear-gradient(120deg, #f06292, #f8bbd0);
+}
+
+/* Category Buttons */
+.category-btn {
+  border: none;
+  padding: 10px 16px;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.category-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Category Colors */
+.category-all { background-color: #f0f0f0; color: #333; }
+.category-online-tutors { background-color: #cce5ff; color: #004085; }
+.category-cooking { background-color: #ffe5b4; color: #8b4513; }
+.category-weaving-sewing { background-color: #fff3cd; color: #856404; }
+.category-handmade-products { background-color: #d4edda; color: #155724; }
+.category-gift-packing { background-color: #f8d7da; color: #721c24; }
+.category-other { background-color: #e2e3e5; color: #383d41; }
+
+/* Selected Style */
+.category-btn.selected {
+  border: 2px solid #000;
+  transform: scale(1.05);
+}
+
+@media (max-width: 576px) {
+  .login-card {
+    padding: 2rem 1.2rem !important;
+  }
+
+  .login-card h3 {
+    font-size: 1.3rem !important;
+  }
+
+  .login-card .btn {
+    font-size: 0.9rem;
+  }
+
+  .login-card input {
+    font-size: 0.9rem;
+  }
+}
+
+/*for login form */
+@media (max-width: 768px) {
+  .login-card {
+    padding: 6vw !important; /* slightly larger for better spacing on small screens */
+    font-size: 0.95rem;
+  }
+
+  .login-card input,
+  .login-card button {
+    font-size: 1rem;
+    padding: 0.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 7vw !important;
+    font-size: 0.9rem;
+  }
+
+  .login-card input,
+  .login-card button {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .form-label {
+    font-size: 14px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 10px;
+  }
+}
+
+
