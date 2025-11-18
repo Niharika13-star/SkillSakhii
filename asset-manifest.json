@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SkillSakhii/static/css/main.1b38a124.css",
+    "main.js": "/SkillSakhii/static/js/main.ddf357ec.js",
+    "static/js/453.acd937f5.chunk.js": "/SkillSakhii/static/js/453.acd937f5.chunk.js",
+    "index.html": "/SkillSakhii/index.html",
+    "main.1b38a124.css.map": "/SkillSakhii/static/css/main.1b38a124.css.map",
+    "main.ddf357ec.js.map": "/SkillSakhii/static/js/main.ddf357ec.js.map",
+    "453.acd937f5.chunk.js.map": "/SkillSakhii/static/js/453.acd937f5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1b38a124.css",
+    "static/js/main.ddf357ec.js"
+  ]
+}
